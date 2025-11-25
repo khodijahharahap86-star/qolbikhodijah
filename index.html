@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qolbi Khodijah - Hijrah dari Hati</title>
+    <meta name="description" content="Busana Muslim Berkualitas Grade A dengan Design Simpel Elegan untuk Aktivitas Sehari-hari">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+            color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #ffecd2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: movePattern 20s linear infinite;
+        }
+
+        @keyframes movePattern {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        .hero-content {
+            text-align: center;
+            color: white;
+            z-index: 2;
+            padding: 20px;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .logo {
+            width: 200px;
+            height: auto;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .hero .tagline {
+            font-size: 1.8rem;
+            font-style: italic;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6b9d, #ffa5c3);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            box-shadow: 0 10px 30px rgba(255,107,157,0.4);
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(255,107,157,0.6);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            background: linear-gradient(135deg, #ff6b9d, #c471ed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* About Section */
+        .about {
+            background: linear-gradient(to bottom, #f8f9fa, #ffffff);
+        }
+
+        .about-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        /* Features Section */
+        .features {
+            background: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #ffffff, #fff0f5);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: #ff6b9d;
+            box-shadow: 0 15px 40px rgba(255,107,157,0.2);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #ff6b9d;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Products Section */
+        .products {
+            background: linear-gradient(to bottom, #fff0f5, #ffe6f0);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-name {
+            color: #ff6b9d;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background: white;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial-card {
+            background: linear-gradient(135deg, #fff0f5, #ffffff);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 5px solid #ff6b9d;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 15px 40px rgba(255,107,157,0.2);
+        }
+
+        .testimonial-text {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            color: #ff6b9d;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .stars {
+            color: #ffa5c3;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, #ff9a9e, #fecfef);
+            color: white;
+            text-align: center;
+        }
+
+        .contact .section-title {
+            color: white;
+            -webkit-text-fill-color: white;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .social-link {
+            background: white;
+            color: #ff6b9d;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .social-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            background: linear-gradient(135deg, #ffa5c3, #ffcce0);
+        }
+
+        .social-icon {
+            font-size: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #e63980;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .tagline {
+                font-size: 1.3rem;
+            }
+
+            .logo {
+                width: 150px;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .products-grid,
+            .features-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scroll Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="https://i.ibb.co/ymYYSLg5/logo.png" alt="Qolbi Khodijah Logo" class="logo">
+            <h1>Qolbi Khodijah</h1>
+            <p class="tagline">✨ Hijrah dari Hati ✨</p>
+            <a href="https://wa.me/6285218742535?text=Halo%20Qolbi%20Khodijah,%20saya%20tertarik%20dengan%20produk%20Anda" class="cta-button">💬 Chat Sekarang</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about fade-in">
+        <h2 class="section-title">Tentang Kami</h2>
+        <div class="about-content">
+            <p>Qolbi Khodijah hadir sebagai pilihan busana muslim yang memadukan keanggunan, kenyamanan, dan nilai-nilai Islami. Kami berkomitmen menghadirkan produk berkualitas tinggi dengan desain simpel elegan yang cocok untuk aktivitas sehari-hari Anda.</p>
+            <br>
+            <p>Setiap produk kami adalah hasil pemberdayaan perempuan sekitar, menjadikan setiap pembelian Anda sebagai bagian dari gerakan sosial yang bermakna. Dengan Qolbi Khodijah, Anda tidak hanya tampil cantik, tapi juga berkontribusi untuk kebaikan bersama.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features fade-in">
+        <h2 class="section-title">Keunggulan Kami</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <h3>Bahan Grade A</h3>
+                <p>Menggunakan bahan berkualitas premium yang lembut, adem, dan tahan lama untuk kenyamanan maksimal</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">👗</div>
+                <h3>Design Simpel Elegan</h3>
+                <p>Desain yang timeless dan modern, sempurna untuk berbagai acara dari casual hingga formal</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📏</div>
+                <h3>Custom Size</h3>
+                <p>Kami melayani pemesanan custom size sesuai kebutuhan Anda untuk hasil yang pas sempurna</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🤝</div>
+                <h3>Pemberdayaan Perempuan</h3>
+                <p>Produk hasil karya perempuan lokal, mendukung ekonomi keluarga dan komunitas sekitar</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products fade-in">
+        <h2 class="section-title">Koleksi Produk</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://i.ibb.co/kgVG94Kg/produk1.jpg" alt="Voal Batik Jambi" class="product-image">
+                <div class="product-info">
+                    <p class="product-name">Voal Batik Jambi Rayya</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.ibb.co/7dx75hgQ/produk2.jpg" alt="Koleksi Gamis Batik" class="product-image">
+                <div class="product-info">
+                    <p class="product-name">Koleksi Gamis Batik</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.ibb.co/qP6k0Tm/produk3.jpg" alt="Set Gamis Casual" class="product-image">
+                <div class="product-info">
+                    <p class="product-name">Set Gamis Casual</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.ibb.co/YBGjYZR3/produk4.jpg" alt="Rok Celana Sport" class="product-image">
+                <div class="product-info">
+                    <p class="product-name">Rok Celana Sport</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://i.ibb.co/XZPZ3Tp8/produk5.jpg" alt="Hijab Voal Qahira" class="product-image">
+                <div class="product-info">
+                    <p class="product-name">Hijab Voal Qahira</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials fade-in">
+        <h2 class="section-title">Testimoni Pelanggan</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Alhamdulillah, gak perlu banyak promosi. Apalagi posting, mereka melihat langsung saya pakai produk Qolby. Alhamdulillah banyak yang tertarik. Semoga Qolby semakin laris manis sebab kualitasnya memang bagus."</p>
+                <p class="testimonial-author">- Sulastri</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Alhamdulillah... Sesampai nya di rumah kedapetan paket udh sampe. MasyaAllah tabarakallah cantik nya. Bahan nya lembut...halus...jaitan rapih...pola nya nyaman di pake. Gk nyesel aku order rokcel dengan kwalitas the best."</p>
+                <p class="testimonial-author">- Customer Setia</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Aku sangat senang dengan kainnya...enak dipakai, ngak panas, buat muslimah mantap...mau pergi, tamasya, rapat, piknik ngak masalah. Dari segi pemakaian sangat enak dan nyaman dipakai. Dari modelnya ngak ribet mudah dipakainya. Kainnya tebal ngak panas sangat suka."</p>
+                <p class="testimonial-author">- Tri Maryani, Klaten</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <p style="font-size: 1.2rem; margin-bottom: 30px;">Dapatkan produk berkualitas dan penawaran menarik. Chat sekarang untuk info lebih lanjut!</p>
+        <div class="social-links">
+            <a href="https://wa.me/6285218742535?text=Halo%20Qolbi%20Khodijah,%20saya%20tertarik%20dengan%20produk%20Anda" class="social-link">
+                <span class="social-icon">💬</span> WhatsApp
+            </a>
+            <a href="https://instagram.com/Qolbi_by_khodijah" target="_blank" class="social-link">
+                <span class="social-icon">📷</span> Instagram
+            </a>
+            <a href="https://tiktok.com/@Qolbi.by.khodijah" target="_blank" class="social-link">
+                <span class="social-icon">🎵</span> TikTok
+            </a>
+            <a href="https://shopee.co.id/Khodijahhijab_" target="_blank" class="social-link">
+                <span class="social-icon">🛍️</span> Shopee
+            </a>
+            <a href="https://facebook.com/QolbiKhodijah" target="_blank" class="social-link">
+                <span class="social-icon">👥</span> Facebook
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Qolbi Khodijah. All Rights Reserved.</p>
+        <p style="margin-top: 10px; font-size: 0.9rem;">Hijrah dari Hati - Busana Muslim Berkualitas</p>
+    </footer>
+
+    <script>
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
